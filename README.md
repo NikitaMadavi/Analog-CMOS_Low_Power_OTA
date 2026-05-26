@@ -1,6 +1,4 @@
-# CMOS_ANALOG_OTA
-
-Low Power 2-Stage OTA Design (CMOS Analog IC Design)
+## Low Power 2-Stage OTA Design (CMOS Analog IC Design)
 
 ## Overview
 This project focuses on the design and layout of a **Low Power 2-stage Operational Transconductance Amplifier (OTA)** with RC compensation in **GPDK 45nm technology**. 
